@@ -327,3 +327,17 @@ html[data-tpc] .rcard:not(.rcard--intro) p.tpc { margin: 0; font-size: 18px; lin
 @media (max-aspect-ratio: 9/10), (max-width: 760px) {
   html[data-tpc] .rcard:not(.rcard--intro) p.tpc { font-size: 14px; line-height: 1.45; }
 }
+
+/* Новогодний финал (тексты заказчика, декабрь 2026): длинный заголовок мельче, поздравление — золотом между снежинками */
+html[data-tpc][data-vehicle] .final__title { font-size: clamp(30px, 3.4vw, 52px); line-height: 1.08; }
+html[data-tpc][data-vehicle="truck"] span.tpc.final__wish, html[data-tpc][data-vehicle="bus"] span.tpc.final__wish {
+  display: inline-flex; align-items: center; gap: 12px; color: var(--gold-hi);
+  font: 600 clamp(17px, 1.6vw, 22px)/1.25 var(--display); letter-spacing: .04em; text-transform: uppercase;
+}
+.final__wish .icon { flex: none; margin: 0 2px; width: 1.1em; height: 1.1em; }
+@media (max-aspect-ratio: 9/10), (max-width: 760px) {
+  html[data-tpc][data-vehicle] .final__title { font-size: clamp(26px, 7.4vw, 36px); }
+  html[data-tpc][data-vehicle="truck"] span.tpc.final__wish, html[data-tpc][data-vehicle="bus"] span.tpc.final__wish { display: inline; font-size: 16px; }
+  .final__wish .icon { margin: 0 8px; vertical-align: -0.15em; }
+  .final__wish .icon:first-child { margin-left: 0; }
+}

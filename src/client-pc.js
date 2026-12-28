@@ -17,7 +17,9 @@ const en = (() => {
     // блоки 2–5 поверх ролика: [заголовок (пусто — только текст), текст]
     truck: { lead: lead(false), cards: [[H[0], assist(CE)], [H[1], loan(CED, 'truck')], [H[2], job('C, CE or D')], [H[3], world('C, CE or D')]] },
     bus: { lead: lead(true), cards: [[H[0], assist('D')], [H[1], loan('D', 'bus')], [H[2], job('D')], [H[3], world('D')]] },
-    endTitle: 'Your road starts with just one message',
+    // новогодний текст заказчика (декабрь 2026; было: 'Your road starts with just one message')
+    endTitle: `Get in touch with us, and we’ll make your dream of becoming a truck${NB}&${NB}bus driver come true`,
+    endText: 'We wish you all the best in the New Year, 2027',
   };
 })();
 
@@ -33,7 +35,9 @@ const ru = (() => {
     titleBreak: 'Ваша дорога',
     truck: { lead: lead(false), cards: [[H[0], assist(CE)], [H[1], loan(CED, 'водителя грузовика')], [H[2], job('C, CE или D')], [H[3], world('C, CE или D')]] },
     bus: { lead: lead(true), cards: [[H[0], assist('D')], [H[1], loan('D', 'водителя автобуса')], [H[2], job('D')], [H[3], world('D')]] },
-    endTitle: 'Ваша дорога начинается всего с одного сообщения',
+    // новогодний текст заказчика (декабрь 2026; было: 'Ваша дорога начинается всего с одного сообщения')
+    endTitle: `Свяжитесь с нами, и мы исполним вашу мечту стать водителем грузовика и автобуса`,
+    endText: 'Желаем вам всего наилучшего в Новом, 2027 году',
   };
 })();
 
@@ -49,7 +53,9 @@ const pl = (() => {
     titleBreak: 'Twoja droga',
     truck: { lead: lead(false), cards: [[H[0], assist(CE)], [H[1], loan(CED, 'kierowcy ciężarówki')], [H[2], job('C, CE lub D')], [H[3], world('C, CE lub D')]] },
     bus: { lead: lead(true), cards: [[H[0], assist('D')], [H[1], loan('D', 'kierowcy autobusu')], [H[2], job('D')], [H[3], world('D')]] },
-    endTitle: 'Twoja droga zaczyna się od zaledwie jednej wiadomości',
+    // новогодний текст заказчика (декабрь 2026; было: 'Twoja droga zaczyna się od zaledwie jednej wiadomości')
+    endTitle: `Zgłoś się do nas, a my spełnimy Twoje marzenie o byciu kierowcą ciężarówki i autobusu`,
+    endText: 'Życzymy Ci wszystkiego najlepszego w Nowym, 2027, Roku',
   };
 })();
 
@@ -65,7 +71,9 @@ const pt = (() => {
     titleBreak: 'Seu caminho',
     truck: { lead: lead(false), cards: [[H[0], assist(CE)], [H[1], loan(CED, 'motorista de caminhão')], [H[2], job('C, CE ou D')], [H[3], world('C, CE ou D')]] },
     bus: { lead: lead(true), cards: [[H[0], assist('D')], [H[1], loan('D', 'motorista de ônibus')], [H[2], job('D')], [H[3], world('D')]] },
-    endTitle: 'Seu caminho começa com apenas uma mensagem',
+    // новогодний текст заказчика (декабрь 2026; было: 'Seu caminho começa com apenas uma mensagem')
+    endTitle: `Junte-se a nós e realizaremos o seu sonho de ser motorista de caminhão e ônibus`,
+    endText: 'Desejamos a você tudo de bom no Ano Novo de 2027',
   };
 })();
 
@@ -81,7 +89,9 @@ const es = (() => {
     titleBreak: 'Tu camino',
     truck: { lead: lead(false), cards: [[H[0], assist(CE)], [H[1], loan(CED, 'camionero')], [H[2], job('C, CE o D')], [H[3], world('C, CE o D')]] },
     bus: { lead: lead(true), cards: [[H[0], assist('D')], [H[1], loan('D', 'conductor de autobús')], [H[2], job('D')], [H[3], world('D')]] },
-    endTitle: 'Tu camino empieza con solo un mensaje',
+    // новогодний текст заказчика (декабрь 2026; было: 'Tu camino empieza con solo un mensaje')
+    endTitle: `Ponte en contacto con nosotros y haremos realidad tu sueño de ser conductor de camión y autobús`,
+    endText: 'Te deseamos lo mejor en el Año Nuevo 2027',
   };
 })();
 
