@@ -150,17 +150,6 @@ function tpcBlocks(lang, t) {
     tpcLead: c ? both((x, v) => `<p class="tpc rcard__lead" data-v="${v}">${esc(x.lead)}</p>`) : '',
     tpcCard1: card(0), tpcCard2: card(1), tpcCard3: card(2), tpcCard4: card(3),
     tpcEndTitle: c ? `<span class="tpc">${esc(c.endTitle)}</span>` : '',
-    // новогодняя открытка заказчика (ролик 480×640, 5,8 с, без звука) — на языке страницы; испанской нет — английская.
-    // Играет один раз, когда открытка появляется на экране, и останавливается на последнем кадре с поздравлением;
-    // нажатие — сначала. Постер — последний кадр (он же при prefers-reduced-motion и Save-Data)
-    tpcCard: c ? (() => {
-      const f = ['en', 'pl', 'pt', 'ru'].includes(lang) ? lang : 'en';
-      const alt = { en: 'Christmas and New Year card from Celtic Rainbow', pl: 'Kartka świąteczna od Celtic Rainbow',
-        pt: 'Cartão de Natal e Ano-Novo da Celtic Rainbow', ru: 'Новогодняя открытка от Celtic Rainbow',
-        es: 'Tarjeta de Navidad y Año Nuevo de Celtic Rainbow' }[lang];
-      return `<button type="button" class="final__card tpc" aria-label="${esc(alt)}"><video muted playsinline preload="none" `
-        + `poster="../assets/cards/${f}.webp" width="480" height="640"><source src="../assets/cards/${f}.mp4" type="video/mp4"></video></button>`;
-    })() : '',
     // новогоднее поздравление под заголовком финала (вместо «!» — снежинка)
     tpcEndText: c && c.endText ? `<span class="tpc final__wish">${icon('i-snow')}<span>${esc(c.endText)}</span>${icon('i-snow')}</span>` : '',
   };
