@@ -168,3 +168,19 @@ html[data-tpc][data-vehicle="truck"] .hud__sub, html[data-tpc][data-vehicle="bus
   .hud__sound.is-fresh { animation: none; }
   .hud__chev, .hud, .hud::before { transition: none; }
 }
+
+/* Новогодняя открытка при входе (shared/card-intro.js): затемнение с размытием и ролик 3:4 по центру */
+.card-intro { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; padding: 16px;
+  background: rgba(8, 10, 12, .72); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  opacity: 0; transition: opacity .45s ease; cursor: pointer; }
+.card-intro.is-on { opacity: 1; }
+.card-intro__card { position: relative; width: min(84vw, 420px, calc(82svh * .75)); cursor: default;
+  transform: scale(.96); transition: transform .45s ease; }
+.card-intro.is-on .card-intro__card { transform: none; }
+.card-intro__card video, .card-intro__card img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4;
+  border: 1px solid var(--line); border-radius: 18px; background: var(--ink); box-shadow: 0 30px 80px rgba(0, 0, 0, .6); }
+.card-intro__close { position: absolute; top: 10px; right: 10px; display: grid; place-items: center; width: 40px; height: 40px;
+  padding: 0; border: 1px solid var(--line); border-radius: 50%; background: var(--glass); color: var(--text); cursor: pointer; }
+.card-intro__close svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.card-intro__close:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .card-intro, .card-intro__card { transition: none; } }
