@@ -171,6 +171,11 @@ document.querySelectorAll('.ride__still source, .ride__still img').forEach(funct
         <a class="btn btn--ghost btn--lg" href="{{telHref}}" aria-label="{{call}} {{phoneDisplay}}">{{iconPhone}}<span>{{phoneDisplay}}</span></a>
         {{fbLink}}
       </div>
+      {{tpcCard}}
+      <script>(function(){var c=document.querySelector('.final__card'),v=c&&c.querySelector('video');if(!v)return;
+var play=function(){v.currentTime=0;var p=v.play();if(p)p.catch(function(){});};c.addEventListener('click',play);
+if(matchMedia('(prefers-reduced-motion: reduce)').matches||(navigator.connection&&navigator.connection.saveData)||!('IntersectionObserver' in window))return;
+var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){io.disconnect();play();}},{threshold:.6});io.observe(v);})();</script>
     </div>
   </section>
 </main>

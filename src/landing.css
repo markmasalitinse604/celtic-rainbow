@@ -341,3 +341,19 @@ html[data-tpc][data-vehicle="truck"] span.tpc.final__wish, html[data-tpc][data-v
   .final__wish .icon { margin: 0 8px; vertical-align: -0.15em; }
   .final__wish .icon:first-child { margin-left: 0; }
 }
+
+/* Новогодняя открытка в финале (только при выбранной машине): ПК — справа от текста, телефон — над заголовком */
+.final__card { padding: 0; border: 1px solid var(--line); border-radius: 18px; overflow: hidden; background: var(--ink);
+  cursor: pointer; box-shadow: 0 24px 60px rgba(0, 0, 0, .55); line-height: 0; }
+.final__card video { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; }
+.final__card:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+html[data-tpc][data-vehicle="truck"] .final__inner, html[data-tpc][data-vehicle="bus"] .final__inner {
+  display: grid; grid-template-columns: minmax(0, 680px) clamp(220px, 24vw, 340px); column-gap: clamp(32px, 5vw, 80px);
+  align-items: center; justify-content: start;
+}
+html[data-tpc][data-vehicle] .final__inner > :not(.final__card) { grid-column: 1; }
+html[data-tpc][data-vehicle] .final__card { grid-column: 2; grid-row: 1 / span 3; max-width: none; }
+@media (max-aspect-ratio: 9/10), (max-width: 760px) {
+  html[data-tpc][data-vehicle="truck"] .final__inner, html[data-tpc][data-vehicle="bus"] .final__inner { grid-template-columns: minmax(0, 1fr); }
+  html[data-tpc][data-vehicle] .final__card { grid-column: 1; grid-row: 1; width: min(62vw, 260px); margin: 0 0 24px; }
+}
